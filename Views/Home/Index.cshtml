@@ -1,0 +1,9 @@
+﻿@model List<Marka>
+<ul>
+    @foreach (var marka in Model)
+    {
+        <li>
+            <a href="/madel/index?markaId=@marka.Id">@marka.Name</a>
+        </li>
+    }
+</ul>
